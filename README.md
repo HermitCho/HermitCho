@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Position** | Game Client Developer |
-| **Language** | Korean (primary) |
+| **Languages** | Korean (Native) |
 | **Education** | Department of Computer Engineering, Hanbat National University |
 | **Training** | NBcamp Unreal Track |
 <!-- | **Email** | your-address | -->

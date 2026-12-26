@@ -49,7 +49,6 @@
 | **Turn-Based Tank Battle Game** | Enemy AI, wave system | 5 | Unreal Engine 5, C++ | Apr – Jun 2026 | Private |
 | **Alley King** | Random map generation, gameplay bug fixes | 3 | Unity, C# | Jun – Dec 2025 | [Repository](https://github.com/HermitCho/CapstoneDesign2) · [My commits](https://github.com/HermitCho/CapstoneDesign2/commits?author=HermitCho) |
 | **Text Console RPG** | Shop system | 6 | C++ | Mar – Apr 2026 | [Repository](https://github.com/parkchanheyk/Text_ConsoleRPG_Project) · [My commits](https://github.com/parkchanheyk/Text_ConsoleRPG_Project/commits?author=HermitCho) |
-| **Bulls and Cows** | Individual | 1 | Unreal Engine 5, C++ | Jun 2026 | [Repository](https://github.com/HermitCho/CHO_MINKI_NBC_Project_9) |
 | **Shatter Stamp** | Individual | 1 | TypeScript, Canvas 2D | Nov 2026 | [Repository](https://github.com/HermitCho/ShatterStamp-Web) |
 
 ## Contributions

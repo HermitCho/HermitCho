@@ -88,12 +88,6 @@ Text-based console RPG
 - Built a shop UI that reflects transactions immediately
 - Integrated the shop with the player's inventory and money
 
-### Bulls and Cows
-1v1 online number-guessing game
-
-- Built the game on a dedicated server architecture
-- Kept answer generation, scoring, timers, and turn control on the server to prevent client tampering
-
 ### Shatter Stamp
 Time-limited chain puzzle game about stamping and shattering blocks
 
